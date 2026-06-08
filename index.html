@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+    <section class="card">
+      <h1>Expense Tracker</h1>
+      <p class="subtitle">Controle suas entradas e saídas.</p>
+
+      <div class="resumo">
+        <div>
+          <span>Saldo</span>
+          <strong id="saldoTotal">R$ 0,00</strong>
+        </div>
+
+        <div>
+          <span>Entradas</span>
+          <strong id="totalEntradas">R$ 0,00</strong>
+        </div>
+
+        <div>
+          <span>Saídas</span>
+          <strong id="totalSaidas">R$ 0,00</strong>
+        </div>
+      </div>
+
+      <div class="form-area">
+        <input id="inputDescricao" type="text" placeholder="Descrição...">
+        <input id="inputValor" type="number" placeholder="Valor...">
+
+        <select id="selectTipo">
+          <option value="entrada">Entrada</option>
+          <option value="saida">Saída</option>
+        </select>
+
+        <button id="botaoAdicionar">Adicionar</button>
+      </div>
+
+      <ul id="listaTransacoes"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
